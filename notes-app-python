@@ -1,0 +1,60 @@
+print("WELCOME TO NOTES APP")
+notes = []
+while True:
+    print("\n1. Add Note")
+    print("2. View Notes")
+    print("3. Delete Note")
+    print("4. Exit")
+    choice = input("Enter your choice: ")
+    if choice == "1":
+        note = input("Enter your note: ")
+        notes.append(note)
+        print("Note added successfully!")
+    elif choice == "2":
+        print("\nYour Notes:")
+        if len(notes) == 0:
+            print("No notes available!")
+        else:
+            for i, note in enumerate(notes, 1):
+                print(i, note)
+    elif choice == "3":
+        number = int(input("Enter note number to delete: "))
+        if 1 <= number <= len(notes):
+            notes.pop(number - 1)
+            print("Note deleted successfully!")
+        else:
+            print("Invalid note number!")
+    elif choice == "4":
+        print("Thank you for using Notes App!")
+        break
+    else:
+        print("Invalid choice!")
+
+        OUTPUT:
+        WELCOME TO NOTES APP
+
+1. Add Note
+2. View Notes
+3. Delete Note
+4. Exit
+
+Enter your choice: 1
+Enter your note: Complete Python project
+Note added successfully!
+
+Enter your choice: 1
+Enter your note: Study for exams
+Note added successfully!
+
+Enter your choice: 2
+
+Your Notes:
+1 Complete Python project
+2 Study for exams
+
+Enter your choice: 3
+Enter note number to delete: 1
+Note deleted successfully!
+
+Enter your choice: 4
+Thank you for using Notes App!
